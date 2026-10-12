@@ -1,0 +1,6 @@
+name: local
+variables:
+  - name: fastapi
+    value: http://127.0.0.1:8010
+  - name: spring
+    value: http://127.0.0.1:8080

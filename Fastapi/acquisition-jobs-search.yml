@@ -1,0 +1,49 @@
+info:
+  name: /acquisition/jobs/search
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{fastapi}}/acquisition/jobs/search"
+  body:
+    type: json
+    data: |-
+      {
+        "roles": [
+          "Backend Developer",
+          "Backend Engineer",
+          "Software Engineer",
+          "Java Developer"
+        ],
+        "seniority": [
+          "Mid-level"
+        ],
+        "technologies": [
+          "Java",
+          "Spring Boot",
+          "Angular"
+        ],
+        "focusAreas": ["Full Stack",
+          "Backend"],
+        "workModels": [
+          "REMOTE"
+        ],
+        "candidateCountry": "Brazil",
+        "candidateRegion": "LATAM",
+        "contractTypes": [
+          "CLT",
+          "CONTRACTOR"
+        ],
+        "searchLanguages": [
+          "pt-BR"
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,23 @@
+info:
+  name: analyze-job
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{fastapi}}/analyze-job"
+  body:
+    type: json
+    data: |-
+      {
+        "jobId": "werecruiter-fullstack-java-2026",
+        "description": "Desenvolvedor(a) FullStack - Java\n\nPublicada em 09 de setembro de 2026\n\nInscrições abertas até 29 de janeiro de 2027\n\nTipo de vaga: Efetivo\n\nModelo de trabalho: Remoto\n\nVaga também para PcD\n\nDescrição da vaga\nEstamos em busca de um profissional para atuar como Desenvolvedor FullStack Java/Angular, para empresa de Software que há mais de 30 anos, desenvolvem soluções que ajudam organizações públicas e privadas que são referência no Brasil a atingir seus objetivos melhorando a performance da gestão. Tendo um time de especialistas em educação, gestão de pessoas, saúde e tecnologia para garantir a transformação digital do seu negócio.\n\nSe você tem interesse em atuar com as tecnologias mais avançadas, confirme sua participação no processo se inscrevendo no link a baixo.\n\nResponsabilidades e atribuições\n\nDesenvolver e manter funcionalidades utilizando Java, Spring e Angular\nAtuar na evolução, sustentação e modernização do ERP Lyceum\nDesenvolver e consumir APIs REST\nAnalisar e implementar regras de negócio\nCorrigir incidentes e realizar manutenções evolutivas e corretivas\nEscrever testes automatizados e apoiar estratégias de qualidade\nParticipar de refinamentos técnicos e funcionais\nContribuir com estimativas de desenvolvimento\nRealizar revisões de código e compartilhar boas práticas\nParticipar de entregas incrementais em ambiente ágil\nApoiar iniciativas de redução de dívida técnica\nContribuir para melhorias de arquitetura, performance e estabilidade\nUtilizar ferramentas de IA generativa para apoio ao desenvolvimento, documentação e entendimento de sistemas legados\n\nRequisitos e qualificações\n\nEsperamos que você tenha\n\nFormação superior em Ciências da Computação, Engenharia da Computação/de Software, Análise e Desenvolvimento de Sistemas, Sistemas\nExperiência com desenvolvimento Full Stack utilizando Java\nExperiência com Spring Framework e Spring Boot\nExperiência com desenvolvimento Front-end utilizando Angular\nExperiência com construção e consumo de APIs REST\nExperiência com banco de dados relacionais e SQL\nExperiência com Git e versionamento de código\nExperiência com arquitetura de software\nExperiência com integração entre sistemas\nExperiência com microsserviços e desacoplamento de aplicações\nExperiência com Docker\nExperiência com pipelines CI/CD\nExperiência com testes automatizados e boas práticas de desenvolvimento\n\nE será um diferencial se você tiver\n\nCertificações em Java\nCertificações Spring Framework\nCertificações Angular ou React\nCertificações Docker\nCertificações DevOps\nCertificações Scrum ou Kanban\nVivência em produtos voltados ao segmento educacional\nExperiência em projetos de transformação tecnológica e modernização de sistemas\nConhecimento em engenharia de software assistida por IA\nPossuir certificações Oracle (plataforma Java)\n\nInformações adicionais\n\nInformações da Vaga\n\nHorário de trabalho: Das 09h às 18h\nRegime: Remoto - CLT\n\nBenefícios que fazem a diferença:\n\nTreinamentos contínuos para você se manter à frente\nVA/VR para seu conforto no dia a dia\nAssistência Médica completa para seu bem-estar\nDay Off no mês do seu aniversário porque celebrar é importante\nWellhub - Gympass para cuidar do corpo e da mente\nPluxe-Cuida, com apoio psicológico, financeiro e jurídico\nSESC para lazer, cultura e bem-estar\nLicença-paternidade estendida para aproveitar mais tempo com a família\n\nEtapas do processo\n\nEtapa 1: Cadastro\nEtapa 2: Triagem\nEtapa 3: Validação\nEtapa 4: Entrevista\nEtapa 5: Avaliação do Gestor\nEtapa 6: Decisão Final\nEtapa 7: Contratação\n\nCultura de Inovação e Crescimento Humanizado!\n\nNa Werecruiter, acreditamos que a cultura organizacional é a chave para o sucesso de qualquer empresa.\n\nEstamos comprometidos em criar um ambiente onde a inovação, o respeito e o crescimento pessoal sejam a base de nossas interações.\n\nValorizamos a diversidade e a inclusão, garantindo que todos os nossos parceiros, colaboradores e clientes se sintam acolhidos e motivados a alcançar seu máximo potencial. Ao fazer parte da nossa equipe ou de uma das empresas que atendemos, você estará contribuindo para um propósito maior: transformar o mercado de trabalho através de conexões humanas significativas.\n\nSiga Nossa Company Page no LinkedIn e Visite Nosso Site :D"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
