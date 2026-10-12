@@ -1,0 +1,16 @@
+info:
+  name: /acquisition/jobs/{source}/{externalId}/fetch-detail
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{spring}}/acquisition/jobs/{{source}}/{{externalId}}/fetch-detail"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

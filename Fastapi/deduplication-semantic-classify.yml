@@ -1,0 +1,49 @@
+info:
+  name: /deduplication/semantic-classify
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{fastapi}}/deduplication/semantic-classify"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "source_a": {
+          "source": "linkedin",
+          "external_id": "example-linkedin-1",
+          "title": "Java Developer",
+          "company": "Example Company",
+          "location": "Remoto",
+          "description": "Desenvolvimento backend com Java e Spring Boot em uma plataforma de pagamentos."
+        },
+        "source_b": {
+          "source": "indeed",
+          "external_id": "example-indeed-2",
+          "title": "Backend Java Developer",
+          "company": "Example Company",
+          "location": "Remote",
+          "description": "Atuar no backend da plataforma de pagamentos utilizando Java e Spring Boot."
+        },
+        "deterministic_evidence": {
+          "title_similarity": 0.6666666666666666,
+          "description_similarity": 0.5,
+          "conflicting_seniority": false,
+          "location_compatibility": "IDENTICAL",
+          "template_guard_triggered": false,
+          "location_guard_triggered": false,
+          "seniority_guard_triggered": false
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

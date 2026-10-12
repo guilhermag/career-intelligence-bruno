@@ -4,3 +4,9 @@ variables:
     value: http://127.0.0.1:8010
   - name: spring
     value: http://127.0.0.1:8080
+  - name: source
+    value: linkedin
+  - name: externalId
+    value: REPLACE_WITH_LINKEDIN_JOB_ID
+  - name: batchLimit
+    value: "5"
