@@ -6,9 +6,6 @@ info:
 http:
   method: POST
   url: "{{spring}}/acquisition/jobs/search"
-  body:
-    type: json
-    data: ""
   auth: inherit
 
 settings:

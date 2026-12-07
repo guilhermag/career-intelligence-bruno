@@ -1,11 +1,11 @@
 info:
-  name: /acquisition/jobs/linkedin/enrichment/batch
+  name: /acquisition/jobs/fetch-details
   type: http
   seq: 3
 
 http:
   method: POST
-  url: "{{spring}}/acquisition/jobs/linkedin/enrichment/batch?limit={{batchLimit}}"
+  url: "{{spring}}/acquisition/jobs/fetch-details"
   auth: inherit
 
 settings:
@@ -14,3 +14,4 @@ settings:
   followRedirects: true
   maxRedirects: 5
   forwardAuthorizationHeader: false
+

@@ -8,5 +8,3 @@ variables:
     value: linkedin
   - name: externalId
     value: REPLACE_WITH_LINKEDIN_JOB_ID
-  - name: batchLimit
-    value: "5"
